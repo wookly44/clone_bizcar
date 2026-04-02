@@ -5,18 +5,18 @@
 <img width="1170" height="860" alt="bizcar" src="https://github.com/user-attachments/assets/41ac798a-785f-4bac-9276-85964d2b36df" />
 
 ## 🔗 링크
-- **배포 링크**: [바로가기](배포 URL)
+- **배포 링크**: https://clone-bizcar.vercel.app/
 - **참고한 원본 사이트**: https://business.lotterental.com/main.do
 
 ---
 
 ## 🛠 기술 스택
 
-<img alt="HTML5" src="https://img.shields.io/badge/HTML5-FFC1CC?style=for-the-badge&logo=html5&logoColor=white"/>
-<img alt="CSS3" src="https://img.shields.io/badge/CSS3-FFD8A8?style=for-the-badge&logo=css3&logoColor=white"/>
-<img alt="Sass" src="https://img.shields.io/badge/Sass-FFE6D6?style=for-the-badge&logo=sass&logoColor=black"/>
-<img alt="SCSS" src="https://img.shields.io/badge/SCSS-E8FFE6?style=for-the-badge&logo=sass&logoColor=black"/>
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-FFEBA1?style=for-the-badge&logo=javascript&logoColor=black"/>
+![HTML5](https://img.shields.io/badge/HTML5-FFC1CC?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-FFD8A8?style=flat&logo=css3&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-FFE6D6?style=flat&logo=sass&logoColor=black)
+![SCSS](https://img.shields.io/badge/SCSS-E8FFE6?style=flat&logo=sass&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFEBA1?style=flat&logo=javascript&logoColor=black)
 
 ---
 
