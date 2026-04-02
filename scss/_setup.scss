@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
+
+// [변수]
+$lotte-red: #EB0410;
+$point-red: #ed1c24;
+$dark: #333;
+$gray: #555;
+$bg-gray: #f6f6f6;
+$font-main: 'Noto Sans KR', sans-serif;
+
+// [믹스인]
+@mixin flex($jc: center, $ai: center) { 
+    display: flex;
+    justify-content: $jc;
+    align-items: $ai;
+}
+@mixin abs-center($x: true, $y: true) { 
+    position: absolute;
+    @if $x and $y {
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    @else if $x {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    @else if $y {
+        top: 50%;
+        transform: translateY(-50%);
+    }
+}
+
+// [리셋 및 공통]
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:$font-main;line-height:1.5;color:$dark;}
+a{text-decoration:none;color:$dark;font-family:$font-main;}
+input, button, textarea, select{font-family: $font-main;}
+ul, ol, li{list-style:none;}
+button{border:none;background-color:transparent;cursor:pointer;}
+
+.inner{width:1400px;margin:0 auto;}
+.p_r{position:relative;}
+.swiper-pagination{
+    span{
+        width: 10px;
+        height: 10px;
+        border-radius: 5px;
+        background-color: #fff;
+        opacity: 1;
+    }
+    .swiper-pagination-bullet-active{
+        width: 34px;
+        height: 12px;
+        background-color: #FF404B;
+    }
+}
+.main_tit{
+    color: #313131;
+    font-size: 48px; 
+    font-weight: 700;
+    text-align: center;
+}
+.more_btn{
+    position: absolute;
+    padding: 10px 30px 10px 10px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    background: url('../img/btn_arrow_right.svg') no-repeat 80px center;
+}
+.red_btn{
+    border: 1px solid $point-red;
+    color: $point-red;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: 700;
+    transition: all 0.3s;
+    cursor: pointer;
+    &:hover{
+        background-color: $point-red;
+        color: #fff;
+    }
+}
+.price{
+    color: $point-red;
+    font-size: 24px;
+    letter-spacing: -0.96px;
+}
