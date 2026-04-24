@@ -5,8 +5,8 @@
 <img width="1170" height="860" alt="bizcar" src="https://github.com/user-attachments/assets/41ac798a-785f-4bac-9276-85964d2b36df" />
 
 ## 🔗 링크
-- **배포 링크**: https://clone-bizcar.vercel.app/
-- **참고한 원본 사이트**: https://business.lotterental.com/main.do
+- **배포 링크**: [바로가기](https://clone-bizcar.vercel.app/)
+- **참고한 원본 사이트**: [비즈카](https://business.lotterental.com/main.do)
 
 ---
 
